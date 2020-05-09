@@ -1,1 +1,3 @@
-Welcome to the editor wiki!
+Table of contents:
+
+* [PW database (in JSON)](https://github.com/pwmirage/editor/wiki/PW-database)
